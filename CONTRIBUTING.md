@@ -52,9 +52,11 @@ Open an issue or short design note before changing:
 
 Do not commit private keys, captured traffic, credentials, or lab secrets. If a change affects trust boundaries or transport guarantees, document the assumptions directly in the pull request.
 
-## Contribution Licensing
+## Contribution Licensing & CLA
+Commercial licensing authority for VX6 belongs exclusively to **Suryansh Deshwal** (see `LICENSE-COMMERCIAL.md`). 
 
-Review `LICENSE-COMMERCIAL.md` before contributing. Commercial licensing
-authority belongs to Suryansh Deshwal, as described there. A contribution does
-not by itself transfer copyright or patent ownership; any such transfer must
-be agreed in writing.
+Before any Pull Request can be merged, the contributor must sign the **VX6 Contributor License Agreement (CLA)**. By submitting a contribution, you agree that:
+1. You have the legal right to submit the code; and
+2. You grant Suryansh Deshwal a perpetual, worldwide, non-exclusive, irrevocable, royalty-free right to use, modify, distribute, and **sublicense your contribution under both open-source and proprietary commercial licenses**.
+
+Contributors who sign the CLA and have code merged will be permanently credited in the VX6 Contributors Hall of Fame.
